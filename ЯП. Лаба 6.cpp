@@ -1,4 +1,4 @@
-//Задача 1
+//в„–1
 //#include <iostream>
 //#include <string>
 //#include <regex>
@@ -20,7 +20,7 @@
 //    return 0;
 //}
 
-//Задача 2
+//в„–2
 //#include <iostream>
 //#include <string>
 //#include <map>
@@ -55,7 +55,7 @@
 //    return 0;
 //}
 
-//Задача 3
+//в„–3
 //#include <iostream>
 //#include <string>
 //#include <cctype>
@@ -90,7 +90,7 @@
 //    return 0;
 //}
 
-//Задача 4
+//в„–4
 //#include <iostream>
 //#include <string>
 //#include <stack>
@@ -127,7 +127,7 @@
 //    return 0;
 //}
 
-//Задача 5
+//в„–5
 //#include <iostream>
 //#include <string>
 //#include <algorithm>
@@ -139,7 +139,7 @@
 //    return 0;
 //}
 
-//Задача 6
+//в„–6
 //#include <iostream>
 //#include <string>
 //#include <sstream>
@@ -153,7 +153,7 @@
 //    SetConsoleOutputCP(1251);
 //
 //    string text;
-//    cout << "Введите текст: ";
+//    cout << "Г‚ГўГҐГ¤ГЁГІГҐ ГІГҐГЄГ±ГІ: ";
 //    getline(cin, text);
 //
 //    istringstream iss(text);
@@ -178,11 +178,11 @@
 //        }
 //    }
 //    if (longest_word.empty()) {
-//        cout << "Текст не содержит слов." << endl;
+//        cout << "Г’ГҐГЄГ±ГІ Г­ГҐ Г±Г®Г¤ГҐГ°Г¦ГЁГІ Г±Г«Г®Гў." << endl;
 //    }
 //    else {
-//        cout << "Самое длинное слово: " << longest_word << endl;
-//        cout << "Его длина: " << max_length << " символов" << endl;
+//        cout << "Г‘Г Г¬Г®ГҐ Г¤Г«ГЁГ­Г­Г®ГҐ Г±Г«Г®ГўГ®: " << longest_word << endl;
+//        cout << "Г…ГЈГ® Г¤Г«ГЁГ­Г : " << max_length << " Г±ГЁГ¬ГўГ®Г«Г®Гў" << endl;
 //    }
 //    return 0;
 //}
